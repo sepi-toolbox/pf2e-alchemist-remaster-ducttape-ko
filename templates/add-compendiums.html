@@ -1,17 +1,17 @@
 <form>
     <div class="form-group">
-        <label for=\"compendium-input\">Compendium:</label>
+        <label for=\"compendium-input\">주제집:</label>
         <div class="flexrow">
-            <input id="compendium-input" type="text" placeholder="Enter compendium name" style="flex: 2;">
-            <button id="add-compendium-btn" type="button" class="button" style="flex: 0.5;">Add</button>
+            <input id="compendium-input" type="text" placeholder="주제집 이름 입력" style="flex: 2;">
+            <button id="add-compendium-btn" type="button" class="button" style="flex: 0.5;">추가</button>
         </div>
     </div>
-	<p style=\"font-size: smaller; color: gray;\"><a href='https://github.com/thejoester/pf2e-alchemist-remaster-ducttape/wiki/Adding-homebrew-compendiums' target='_blank'>Learn more</a></p>
+	<p style=\"font-size: smaller; color: gray;\"><a href='https://github.com/thejoester/pf2e-alchemist-remaster-ducttape/wiki/Adding-homebrew-compendiums' target='_blank'>자세히 보기</a></p>
 
     <hr>
 
     <div class="form-group">
-        <label>Compendiums to be added:</label>
+        <label>추가할 주제집:</label>
         <ul>
             {{#each tempCompendiums}}
             <li class="flexrow">
@@ -25,7 +25,7 @@
     </div>
 
     <div class="form-group">
-		<label>Saved Compendiums:</label>
+		<label>저장된 주제집:</label>
 		<ul>
 			{{#each savedCompendiums}}
 			<li class="flexrow">
@@ -41,6 +41,6 @@
     <hr>
 
     <div class="form-group">
-        <button id="save-compendiums-btn" type="button" class="button">Save</button>
+        <button id="save-compendiums-btn" type="button" class="button">저장</button>
     </div>
 </form>
